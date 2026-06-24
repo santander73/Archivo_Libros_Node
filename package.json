@@ -1,0 +1,11 @@
+{
+  "name": "archivos_libros_node",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-fileupload": "^1.5.2",
+    "morgan": "^1.11.0",
+    "yargs": "^18.0.0"
+  }
+}
